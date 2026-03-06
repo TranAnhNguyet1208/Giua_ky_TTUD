@@ -23,3 +23,9 @@
 ### 3.1
 ### 3.2
 ### 3.3
+
+## Hướng dẫn chạy:
+Chạy để tạo file.class
+`javac filename.java`
+Chạy file.class
+`java filename`
